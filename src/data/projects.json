@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "E-Commerce Platform",
+    "description": "A full-stack e-commerce platform with product management, shopping cart, and secure payment integration.",
+    "stack": ["React", "Node.js", "MongoDB", "Stripe"],
+    "github": "https://github.com/yourusername/ecommerce-platform",
+    "demo": "https://demo-ecommerce.example.com",
+    "image": "https://via.placeholder.com/600x400/3b82f6/ffffff?text=E-Commerce+Platform"
+  },
+  {
+    "id": 2,
+    "name": "Task Management App",
+    "description": "A collaborative task management application with real-time updates, team collaboration features, and analytics dashboard.",
+    "stack": ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
+    "github": "https://github.com/yourusername/task-manager",
+    "demo": "https://demo-taskmanager.example.com",
+    "image": "https://via.placeholder.com/600x400/2563eb/ffffff?text=Task+Manager"
+  },
+  {
+    "id": 3,
+    "name": "Weather Dashboard",
+    "description": "An interactive weather dashboard that provides real-time weather data, forecasts, and visualizations using external APIs.",
+    "stack": ["React", "Tailwind CSS", "Chart.js", "OpenWeather API"],
+    "github": "https://github.com/yourusername/weather-dashboard",
+    "demo": "https://demo-weather.example.com",
+    "image": "https://via.placeholder.com/600x400/1d4ed8/ffffff?text=Weather+Dashboard"
+  },
+  {
+    "id": 4,
+    "name": "Blog Platform",
+    "description": "A modern blogging platform with markdown support, syntax highlighting, and SEO optimization.",
+    "stack": ["Next.js", "MDX", "Tailwind CSS", "Vercel"],
+    "github": "https://github.com/yourusername/blog-platform",
+    "demo": "https://demo-blog.example.com",
+    "image": "https://via.placeholder.com/600x400/60a5fa/ffffff?text=Blog+Platform"
+  },
+  {
+    "id": 5,
+    "name": "Social Media Dashboard",
+    "description": "A comprehensive social media analytics dashboard that aggregates data from multiple platforms.",
+    "stack": ["React", "Python", "FastAPI", "PostgreSQL"],
+    "github": "https://github.com/yourusername/social-dashboard",
+    "demo": "https://demo-social.example.com",
+    "image": "https://via.placeholder.com/600x400/3b82f6/ffffff?text=Social+Dashboard"
+  },
+  {
+    "id": 6,
+    "name": "Portfolio Generator",
+    "description": "A tool that helps developers create beautiful portfolio websites with customizable themes and templates.",
+    "stack": ["React", "TypeScript", "Tailwind CSS", "Vite"],
+    "github": "https://github.com/yourusername/portfolio-generator",
+    "demo": "https://demo-portfolio.example.com",
+    "image": "https://via.placeholder.com/600x400/2563eb/ffffff?text=Portfolio+Generator"
+  }
+]
