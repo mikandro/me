@@ -47,16 +47,16 @@ const Hero = () => {
           </motion.div>
 
           <motion.h1 className="hero-title" variants={itemVariants}>
-            <span className="gradient-text">Your Name</span>
+            <span className="gradient-text">Mihail Andritchi</span>
           </motion.h1>
 
           <motion.h2 className="hero-subtitle" variants={itemVariants}>
-            Full Stack Developer & Problem Solver
+            Backend Developer & Systems Engineer
           </motion.h2>
 
           <motion.p className="hero-description" variants={itemVariants}>
-            I build exceptional digital experiences with modern technologies.
-            Passionate about creating clean, efficient, and user-friendly applications.
+            I build robust backend systems and scalable applications with Go and modern web technologies.
+            Passionate about clean code, system design, and solving complex problems.
           </motion.p>
 
           <motion.div className="hero-cta" variants={itemVariants}>

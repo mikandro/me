@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import {
   FaReact,
   FaNodeJs,
-  FaPython,
   FaGitAlt,
   FaDocker,
   FaAws
@@ -10,27 +9,27 @@ import {
 import {
   SiJavascript,
   SiTypescript,
-  SiMongodb,
   SiPostgresql,
   SiTailwindcss,
-  SiNextdotjs
+  SiGo,
+  SiVim
 } from 'react-icons/si';
 import './About.css';
 
 const About = () => {
   const skills = [
-    { name: 'JavaScript', icon: <SiJavascript />, color: '#F7DF1E' },
+    { name: 'Go', icon: <SiGo />, color: '#00ADD8' },
     { name: 'TypeScript', icon: <SiTypescript />, color: '#3178C6' },
+    { name: 'JavaScript', icon: <SiJavascript />, color: '#F7DF1E' },
     { name: 'React', icon: <FaReact />, color: '#61DAFB' },
-    { name: 'Next.js', icon: <SiNextdotjs />, color: '#000000' },
     { name: 'Node.js', icon: <FaNodeJs />, color: '#339933' },
-    { name: 'Python', icon: <FaPython />, color: '#3776AB' },
-    { name: 'MongoDB', icon: <SiMongodb />, color: '#47A248' },
     { name: 'PostgreSQL', icon: <SiPostgresql />, color: '#4169E1' },
+    { name: 'REST API', icon: <FaNodeJs />, color: '#339933' },
     { name: 'Tailwind CSS', icon: <SiTailwindcss />, color: '#06B6D4' },
     { name: 'Git', icon: <FaGitAlt />, color: '#F05032' },
     { name: 'Docker', icon: <FaDocker />, color: '#2496ED' },
-    { name: 'AWS', icon: <FaAws />, color: '#FF9900' }
+    { name: 'AWS', icon: <FaAws />, color: '#FF9900' },
+    { name: 'Vim', icon: <SiVim />, color: '#019733' }
   ];
 
   const containerVariants = {
@@ -75,19 +74,19 @@ const About = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p>
-              I'm a passionate software engineer with a strong focus on building scalable,
-              user-centric applications. With expertise in modern web technologies, I strive
-              to create solutions that make a difference.
+              I'm a backend developer specializing in Go, with a passion for building robust,
+              scalable systems and solving complex engineering challenges. I focus on clean
+              code, efficient algorithms, and system design principles.
             </p>
             <p>
-              My journey in software development has equipped me with a diverse skill set,
-              ranging from front-end frameworks to back-end architectures. I'm constantly
-              learning and adapting to new technologies to deliver the best possible results.
+              My expertise spans backend development, API design, and systems programming.
+              From URL shorteners and rate limiters to financial data processors and custom
+              parsers, I enjoy tackling diverse technical problems and building practical solutions.
             </p>
             <p>
-              When I'm not coding, you can find me contributing to open-source projects,
-              writing technical articles, or exploring new programming paradigms. I believe
-              in continuous growth and sharing knowledge with the developer community.
+              I'm constantly learning and experimenting with new technologies, whether it's
+              implementing fundamental algorithms, exploring distributed systems concepts,
+              or building full-stack applications with modern frameworks.
             </p>
           </motion.div>
 
