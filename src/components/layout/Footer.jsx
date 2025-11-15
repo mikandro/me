@@ -8,20 +8,14 @@ const Footer = () => {
     {
       name: 'GitHub',
       icon: <FiGithub />,
-      url: 'https://github.com/yourusername',
+      url: 'https://github.com/mikandro',
       label: 'Visit GitHub profile'
     },
     {
       name: 'LinkedIn',
       icon: <FiLinkedin />,
-      url: 'https://linkedin.com/in/yourusername',
+      url: 'https://linkedin.com/in/mihail-andritchi',
       label: 'Visit LinkedIn profile'
-    },
-    {
-      name: 'Email',
-      icon: <FiMail />,
-      url: 'mailto:your.email@example.com',
-      label: 'Send an email'
     }
   ];
 
@@ -46,7 +40,7 @@ const Footer = () => {
 
           <div className="footer-text">
             <p>
-              Made with <FiHeart className="heart-icon" /> by Your Name
+              Made with <FiHeart className="heart-icon" /> by Mihail Andritchi
             </p>
             <p className="copyright">
               &copy; {currentYear} All rights reserved.

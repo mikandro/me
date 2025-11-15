@@ -1,56 +1,56 @@
 [
   {
     "id": 1,
-    "name": "E-Commerce Platform",
-    "description": "A full-stack e-commerce platform with product management, shopping cart, and secure payment integration.",
-    "stack": ["React", "Node.js", "MongoDB", "Stripe"],
-    "github": "https://github.com/yourusername/ecommerce-platform",
-    "demo": "https://demo-ecommerce.example.com",
-    "image": "https://via.placeholder.com/600x400/3b82f6/ffffff?text=E-Commerce+Platform"
+    "name": "URL Shortener",
+    "description": "A complete URL shortening service with Go backend and JavaScript frontend. Features link analytics, custom aliases, and RESTful API.",
+    "stack": ["Go", "JavaScript", "REST API"],
+    "github": "https://github.com/mikandro/url_shortener",
+    "demo": "",
+    "image": "https://via.placeholder.com/600x400/00ADD8/ffffff?text=URL+Shortener"
   },
   {
     "id": 2,
-    "name": "Task Management App",
-    "description": "A collaborative task management application with real-time updates, team collaboration features, and analytics dashboard.",
-    "stack": ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
-    "github": "https://github.com/yourusername/task-manager",
-    "demo": "https://demo-taskmanager.example.com",
-    "image": "https://via.placeholder.com/600x400/2563eb/ffffff?text=Task+Manager"
+    "name": "Rate Limiter",
+    "description": "A high-performance rate limiting implementation in Go, demonstrating distributed systems concepts and API throttling strategies.",
+    "stack": ["Go", "Algorithms", "Systems Design"],
+    "github": "https://github.com/mikandro/rate-limiter",
+    "demo": "",
+    "image": "https://via.placeholder.com/600x400/00ADD8/ffffff?text=Rate+Limiter"
   },
   {
     "id": 3,
-    "name": "Weather Dashboard",
-    "description": "An interactive weather dashboard that provides real-time weather data, forecasts, and visualizations using external APIs.",
-    "stack": ["React", "Tailwind CSS", "Chart.js", "OpenWeather API"],
-    "github": "https://github.com/yourusername/weather-dashboard",
-    "demo": "https://demo-weather.example.com",
-    "image": "https://via.placeholder.com/600x400/1d4ed8/ffffff?text=Weather+Dashboard"
+    "name": "Candlesticks Analytics",
+    "description": "Financial data processing tool that reads and computes candlestick patterns from asset values. Built for analyzing market trends and price movements.",
+    "stack": ["TypeScript", "Financial Data", "Data Visualization"],
+    "github": "https://github.com/mikandro/candlesticks",
+    "demo": "",
+    "image": "https://via.placeholder.com/600x400/3178C6/ffffff?text=Candlesticks"
   },
   {
     "id": 4,
-    "name": "Blog Platform",
-    "description": "A modern blogging platform with markdown support, syntax highlighting, and SEO optimization.",
-    "stack": ["Next.js", "MDX", "Tailwind CSS", "Vercel"],
-    "github": "https://github.com/yourusername/blog-platform",
-    "demo": "https://demo-blog.example.com",
-    "image": "https://via.placeholder.com/600x400/60a5fa/ffffff?text=Blog+Platform"
+    "name": "JSON Parser",
+    "description": "A custom JSON parser implementation in Go, showcasing parsing algorithms and language processing fundamentals.",
+    "stack": ["Go", "Parsing", "Algorithms"],
+    "github": "https://github.com/mikandro/json_parser",
+    "demo": "",
+    "image": "https://via.placeholder.com/600x400/00ADD8/ffffff?text=JSON+Parser"
   },
   {
     "id": 5,
-    "name": "Social Media Dashboard",
-    "description": "A comprehensive social media analytics dashboard that aggregates data from multiple platforms.",
-    "stack": ["React", "Python", "FastAPI", "PostgreSQL"],
-    "github": "https://github.com/yourusername/social-dashboard",
-    "demo": "https://demo-social.example.com",
-    "image": "https://via.placeholder.com/600x400/3b82f6/ffffff?text=Social+Dashboard"
+    "name": "CCWC - Code Challenge",
+    "description": "Implementation of the wc (word count) Unix command-line tool in Go, demonstrating systems programming and CLI development skills.",
+    "stack": ["Go", "CLI", "Systems Programming"],
+    "github": "https://github.com/mikandro/ccwc",
+    "demo": "",
+    "image": "https://via.placeholder.com/600x400/00ADD8/ffffff?text=CCWC"
   },
   {
     "id": 6,
-    "name": "Portfolio Generator",
-    "description": "A tool that helps developers create beautiful portfolio websites with customizable themes and templates.",
-    "stack": ["React", "TypeScript", "Tailwind CSS", "Vite"],
-    "github": "https://github.com/yourusername/portfolio-generator",
-    "demo": "https://demo-portfolio.example.com",
-    "image": "https://via.placeholder.com/600x400/2563eb/ffffff?text=Portfolio+Generator"
+    "name": "URL Shortener UI",
+    "description": "Frontend interface for the URL shortener service. Clean, responsive design for managing and creating shortened URLs.",
+    "stack": ["JavaScript", "HTML", "CSS", "REST API"],
+    "github": "https://github.com/mikandro/url-shortener-ui",
+    "demo": "",
+    "image": "https://via.placeholder.com/600x400/F7DF1E/333333?text=URL+Shortener+UI"
   }
 ]

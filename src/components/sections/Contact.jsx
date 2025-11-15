@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FiMail, FiGithub, FiLinkedin, FiTwitter, FiSend } from 'react-icons/fi';
+import { FiMail, FiGithub, FiLinkedin, FiSend } from 'react-icons/fi';
 import { useState } from 'react';
 import './Contact.css';
 
@@ -38,17 +38,12 @@ const Contact = () => {
     {
       icon: <FiGithub />,
       label: 'GitHub',
-      link: 'https://github.com/yourusername'
+      link: 'https://github.com/mikandro'
     },
     {
       icon: <FiLinkedin />,
       label: 'LinkedIn',
-      link: 'https://linkedin.com/in/yourusername'
-    },
-    {
-      icon: <FiTwitter />,
-      label: 'Twitter',
-      link: 'https://twitter.com/yourusername'
+      link: 'https://linkedin.com/in/mihail-andritchi'
     }
   ];
 
